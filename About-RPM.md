@@ -1,3 +1,4 @@
+```
 To install a package
 
 # rpm -i package.rpm
@@ -50,3 +51,4 @@ Extract cpio archive from RPM Package Manager (RPM) package
 -m = preserve modification time
 -v = verbose
 
+```
